@@ -1,0 +1,53 @@
+# Flutter/Dart build output
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/google-services.json
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner/GoogleService-Info.plist
+*.ipa
+
+# macOS
+macos/Pods/
+macos/.symlinks/
+
+# Dart
+*.dart_snapshot
+.pub/
+.pub-cache/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Coverage
+coverage/
+
+# Web build
+web/
+!web/index.html
+!web/manifest.json
+!web/favicon.png
+!web/icons/
+
+# Misc
+.DS_Store
+*.log
+flutter_01.png
